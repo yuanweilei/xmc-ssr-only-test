@@ -2,10 +2,7 @@ import { useEffect, JSX } from 'react';
 import { GetServerSideProps } from 'next';
 import NotFound from 'src/NotFound';
 import Layout from 'src/Layout';
-import {
-  SitecoreContext,
-  ComponentPropsContext
-} from '@sitecore-jss/sitecore-jss-nextjs';
+import { SitecoreContext, ComponentPropsContext } from '@sitecore-jss/sitecore-jss-nextjs';
 import { handleEditorFastRefresh } from '@sitecore-jss/sitecore-jss-nextjs/utils';
 import { SitecorePageProps } from 'lib/page-props';
 import { sitecorePagePropsFactory } from 'lib/page-props-factory';
